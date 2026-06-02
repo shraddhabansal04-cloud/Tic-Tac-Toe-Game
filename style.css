@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background: url(https://plus.unsplash.com/premium_photo-1673126680735-8aff392ab5ff?q=80&w=663&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    text-align: center;
+}
+main{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: rgb(71, 100, 14)
+}
+.container{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boxes{
+    height: 60vmin;
+    width: 80vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: .6rem;
+}
+.box{
+    height: 20vmin;
+    width: 20vmin;
+    border-radius: 1rem;
+    border: 2px solid rgb(105, 142, 31);
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size: 12vmin;
+    color: rgb(113, 37, 37);
+    background-color: #d6e9a3;
+}
+#reset-btn{
+    padding: .8rem;
+    font-size: 1rem;
+    background-color: yellowgreen;
+    color: rgb(113, 37, 37);
+    font-weight: 600;
+    border-radius: 1rem;
+    border: 2px solid rgb(105, 142, 31);
+    margin: 1rem;
+}
+.msg-container{
+    flex-direction: column;
+    margin: 5px;
+}
+#msg{
+    color: rgb(16, 71, 165);
+    font-size: 7vmin;
+}
+#new-btn{
+    padding: .8rem;
+    font-size: 1rem;
+    background-color: yellowgreen;
+    color: rgb(113, 37, 37);
+    font-weight: 600;
+    border-radius: 1rem;
+   border: 2px solid rgb(105, 142, 31);
+    margin: 1rem;
+}
+.hide{
+    display: none;
+}
+
